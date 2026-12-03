@@ -97,7 +97,7 @@ NodeJS 12 or later, and expects yarn to be installed globally.
 Add the following line to your Podfile:
 
 ```ruby
-pod 'Dependiject', '~> 1.1'
+pod 'Dependiject', :git => 'https://github.com/Tiny-Home-Consulting/Dependiject.git', :tag => '1.2.0'
 ```
 
 ### Swift Package Manager
@@ -107,7 +107,7 @@ Add the following entry to the `dependencies` array in your Package.swift:
 ```swift
 .package(
     url: "https://github.com/Tiny-Home-Consulting/Dependiject.git",
-    .upToNextMajor(from: "1.1.0")
+    .upToNextMajor(from: "1.2.0")
 )
 ```
 
@@ -136,10 +136,10 @@ also be run in Xcode.
 Dependiject is released under the MPL-2.0 license. See [LICENSE][6] for details.
 
 [1]: https://img.shields.io/badge/swift-~%3E%206.2-orange
-[2]: https://img.shields.io/cocoapods/l/Dependiject?color=blue
-[3]: https://img.shields.io/cocoapods/p/Dependiject?color=yellowgreen
+[2]: https://img.shields.io/github/license/Tiny-Home-Consulting/Dependiject?color=blue
+[3]: https://img.shields.io/badge/platform-ios%20%7C%20macos%20%7C%20watchos%20%7C%20tvos%20%7C%20visionos-green
 [4]: #documentation
 [5]: ./Example/
 [6]: ./LICENSE
-[7]: https://img.shields.io/cocoapods/v/Dependiject
+[7]: https://img.shields.io/github/v/tag/Tiny-Home-Consulting/Dependiject?label=version
 [8]: #automated-tests
