@@ -1,5 +1,5 @@
 PODS:
-  - Dependiject (1.1.0)
+  - Dependiject (1.2.0)
 
 DEPENDENCIES:
   - Dependiject (from `../`)
@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  Dependiject: f674aaf921251c599fa60b975f88fca338d9cb75
+  Dependiject: 8f0609dde6522d6abe7bfdeb7666d5db05e7d3f3
 
 PODFILE CHECKSUM: 6237f6246b883fd67cb3614045851ff6eb2ebd51
 

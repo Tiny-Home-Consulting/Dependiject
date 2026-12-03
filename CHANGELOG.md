@@ -5,6 +5,8 @@ formatting guidelines.
 
 ## Unreleased
 
+## [1.2.0] - 2026-12-03
+
 ### Removed
 
 - Dropped support for Swift &lt; 6.2 (Xcode &lt; 26.0).
@@ -111,3 +113,4 @@ Initial release.
 [0.3.0]: https://github.com/Tiny-Home-Consulting/Dependiject/tree/0.3.0
 [1.0.0]: https://github.com/Tiny-Home-Consulting/Dependiject/tree/1.0.0
 [1.1.0]: https://github.com/Tiny-Home-Consulting/Dependiject/tree/1.1.0
+[1.2.0]: https://github.com/Tiny-Home-Consulting/Dependiject/tree/1.2.0
